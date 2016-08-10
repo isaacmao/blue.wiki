@@ -1,4 +1,4 @@
-Blue drema
+Blue dream
 
 I always wonder why music industry has become such a shape. Back to 1930s,if a lady in Shanghai had a gramophone, she can definitely play "Heebie Jeebies" by Louis Armstrong with imported vinyl record. However today, you would find it very difficult to listen good music from different regions through so called "streaming" music service freely like putting a needle on turntable. 
 
