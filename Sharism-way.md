@@ -1,0 +1,5 @@
+Sharing played very important role in the evolution of human society. Actually until people learnt to share, we can't call it society. Sharing fostered different relationship between each other and started to define roles in society. Someone share something unique than others can be valued and exchanged, the reciprocal benefit can be enlarged with trust. 
+
+In the past several years, I used Sharism to describe this long value-based relationship especially putting into contemporary context. Sharism defines sharing as the core of creating value along social network, which then spawn new values along the sharing path. With Sharism explanation, we can start to understand how social media could help creations, as well generating a better democracy if we keep consolidating openness, transparency and rewarding to sharing. 
+
+Reward to sharing is very important,if people shares more, he/she should be rewarded for the sharing. Otherwise, the equilibrium will be lost. The others who enjoyed the sharing from sharers will become leech and destroy the motivations of sharing in the whole realm. Designing the best way to maintain this Sharism scheme is very relevant. 
