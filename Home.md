@@ -1,6 +1,6 @@
 Blue dream
 
-I always wonder why music industry has become such a shape. Back to 1930s,if a lady in Shanghai had a gramophone, she can definitely play "Heebie Jeebies" by Louis Armstrong with imported vinyl record. However today, you would find it very difficult to listen good music from different regions through so called "streaming" music service freely like putting a needle on turntable. 
+I always wonder why music industry has become such a shape. Back to 1930s,if a lady in Shanghai had a gramophone, she can definitely play "Heebie Jeebies" by Louis Armstrong with imported disc. However,after decades to 21 century today, you would find it very difficult to listen good music from other regions through so called "streaming" music services, as freely as putting a needle on turntable. 
 
 It's hard to unleash music because millions of songs were locked in copyright cages. To free them, we have to take billions of dollars to fight with copyright holders, which are not musicians but a few of those label companies. Of course they have strong legitimacy to hold them and play monopoly with touch settings to music services. It is definitely not only a hurt of innovations, many startup can't even take off before their departing, but also a deprivation of the freedom of listeners. In today's world, music listeners are over-charged to listen to limited songs. Seems users can choose from a big amount of songs, in fact, they will mostly miss in the jungle selections("Tyranny of choices").
 
