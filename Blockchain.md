@@ -1,0 +1,7 @@
+Applying Sharism to music is not easy unless we found a great way to make sure the sharing of music can be fair and viable. 
+
+In P2P sharing of music at early stages, we only engaged uploaders and downloaders, nonetheless, the creators has been ignored, nor being rewarded. So the network of P2P file sharing is not the perfect model for the whole problem solving. Some efforts, like Bittorrent Bundle, didn't get this solved because musicians didn't see visible benefit from their sharing as well. 
+
+To solve this, we should create a digital ledger as commons, to convert musicians as creators into the player of the whole sharing realm. The ledger itself then generate proof of value to reward back to the sharers(initially the creators, later the musicians themselves). Let's put it in today's context, the ledger should be a blockchain running bitcoin-like crypotocurrency. So the sharers(including private sharing between friends and public sharing from musician) should be rewarded of this currency,naturally based on their sharing value. 
+
+It's very possible today to make the legacy of p2p sharing merged into today's cryptocurrency if we don't cut them off, but regarding them as a whole lineage. Since p2p file sharing is private, we may reward them less, but once they become the backbone of the whole network. Many private sharing will help boost the musicians to share and earn and eventually make them sustainable with their great creations. 
